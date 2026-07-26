@@ -2,26 +2,53 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)  
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-red)   
+![Google Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active-success)
+
+## 🌐 Live Demo
+
+👉 **Try the application here:** https://ai-powered-code-reviewee.streamlit.app/
 
 **AI Powered Code Reviewer** is a Streamlit-based application that leverages **Google Gemini** to automatically review source code and software projects. It provides actionable insights on security, performance, maintainability, readability, and best practices through an interactive dashboard, conversational assistant, and downloadable HTML reports.
 
-## Preview
+## 📚 Table of Contents
 
-Add screenshots to the `assets/` folder and reference them here to showcase the project. Example:
+- [Features](#features)
+- [Screenshots](#-screenshots)
+- [Supported Inputs](#supported-inputs)
+- [What the Reviewer Checks](#what-the-reviewer-checks)
+- [Tech Stack](#tech-stack)
+- [Installation](#quickstart--development--local-run)
+- [Configuration](#configuration--api-keys)
+- [Future Improvements](#future-improvements)
+- [Contributing](#contributing)
 
-```
+  ## 🚀 Project Highlights
+
+- 🤖 AI-powered code review using Google Gemini
+- 📁 Analyze source files, ZIP projects, and GitHub repositories
+- 📊 Interactive dashboard with quality metrics and visualizations
+- 💬 Chat with your uploaded code using AI
+- 📄 Download detailed HTML review reports
+- 🎯 Supports multiple programming languages
+
+
+## 📸 Screenshots
+
 <p align="center">
-  <img src="assets/dashboard.png" width="900">
+  <img src="assets/home.png" width="48%">
+  <img src="assets/dashboard.png" width="48%">
 </p>
-```
 
-Recommended images to include:
+<p align="center">
+  <img src="assets/analysis.png" width="48%">
+  <img src="assets/recommendations.png" width="48%">
+</p>
 
-- `assets/dashboard.png` — main dashboard with score and radar chart
-- `assets/report.png` — HTML report preview
-- `assets/chat.png` — chat-with-code interface
-
+<p align="center">
+  <img src="assets/chat.png" width="48%">
+  <img src="assets/report.png" width="48%">
+</p>
 ---
 
 ## Features
@@ -141,111 +168,7 @@ Planned enhancements and ideas:
 
 ---
 
-
-
 This repository contains the Streamlit frontend and helper modules used to run the reviewer locally.
-
----
-
-## Features
-
-- Upload a single source file (Python, C/C++, Java, JavaScript, TypeScript, Go, C#) and receive an AI-generated review.
-- Paste source code directly into the UI and review it.
-- Upload a ZIP archive of a project for a full-project review.
-- Enter a public GitHub repository URL to clone and review the repository.
-- Interactive dashboard with overall score, radar chart, metrics, strengths, weaknesses, and recommendations.
-- Chat with your reviewed code: ask questions about the analysis and the source.
-- Export a detailed HTML report and download it locally.
-
----
-
-## Requirements
-
-- Python 3.10+ (test with the version you plan to run)
-- Streamlit
-- plotly
-- Any additional dependencies required by reviewer modules (see `requirements.txt` if present)
-
-Note: The AI integration is implemented to use Google Gemini in the UI text; ensure the modules in `reviewer/` are configured with the appropriate API/SDK and credentials.
-
----
-
-## Quickstart — Development / Local Run
-
-1. Clone the repository and change into the project directory:
-
-   ```bash
-   git clone <this-repo-url>
-   cd "D:\\Portfolio\\AI Code Reviewer"
-   ```
-
-2. (Recommended) Create and activate a virtual environment:
-
-   ```bash
-   python -m venv .venv
-   .\.venv\\Scripts\\activate
-   ```
-
-3. Install dependencies. If a `requirements.txt` exists, run:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-   Otherwise, install minimum dependencies:
-
-   ```bash
-   pip install streamlit plotly
-   ```
-
-4. Run the Streamlit app:
-
-   ```bash
-   streamlit run app.py
-   ```
-
-5. Open the displayed local URL in your browser (typically http://localhost:8501).
-
----
-
-## Configuration
-
-- The `reviewer/` package contains the code that interacts with the AI model and handles generating/saving HTML reports. Configure any API keys, tokens, or SDK settings there.
-- If environment variables are required (e.g., for Google credentials), set them before launching Streamlit. Example on Windows PowerShell:
-
-  ```powershell
-  $env:GOOGLE_API_KEY = "your-api-key"
-  streamlit run app.py
-  ```
-
----
-
-## Supported Languages
-
-- Python (.py)
-- C / C++ (.c, .cpp)
-- Java (.java)
-- JavaScript (.js)
-- TypeScript (.ts)
-- Go (.go)
-- C# (.cs)
-
----
-
-## Project Structure
-
-- app.py — Streamlit front-end and UI logic
-- reviewer/ — AI integration and review generation logic (not included in this README)
-- requirements.txt — Python dependencies (if present)
-
----
-
-## Notable Fixes (Recent)
-
-- Removed duplicate "Source Code" display in the Upload File tab to avoid rendering the same code block twice.
-- Fixed an invalid parameter passed to `st.download_button` (removed `use_container_width=True`) which caused a TypeError at runtime when downloading the GitHub HTML report.
-
-These were small, surgical edits to improve runtime stability and UI correctness.
 
 ---
 
