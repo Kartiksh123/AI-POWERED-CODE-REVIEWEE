@@ -5,12 +5,21 @@ import json
 import os
 import traceback
 
+import streamlit as st
+from dotenv import load_dotenv
+import os
+
 load_dotenv()
 
-api_key = os.getenv("GOOGLE_API_KEY")
+# Try Streamlit Cloud secrets first
+api_key = st.secrets.get("GOOGLE_API_KEY")
+
+# Fall back to local .env
+if not api_key:
+    api_key = os.getenv("GOOGLE_API_KEY")
 
 if not api_key:
-    raise Exception("GOOGLE_API_KEY not found in .env file")
+    raise Exception("GOOGLE_API_KEY not found. Add it to Streamlit Secrets or .env")
 
 client = genai.Client(api_key=api_key)
 
