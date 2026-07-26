@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)  
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-red)   
 ![Status](https://img.shields.io/badge/Status-Active-success)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success)](ai-powered-code-revieweel.streamlit.app)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success)](https://ai-powered-code-revieweel.streamlit.app)
 
 **AI Powered Code Reviewer** is a Streamlit-based application that leverages **Google Gemini** to automatically review source code and software projects. It provides actionable insights on security, performance, maintainability, readability, and best practices through an interactive dashboard, conversational assistant, and downloadable HTML reports.
 
