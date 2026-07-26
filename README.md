@@ -10,22 +10,45 @@
 
 **AI Powered Code Reviewer** is a Streamlit-based application that leverages **Google Gemini** to automatically review source code and software projects. It provides actionable insights on security, performance, maintainability, readability, and best practices through an interactive dashboard, conversational assistant, and downloadable HTML reports.
 
+## 📚 Table of Contents
+
+- [Features](#features)
+- [Screenshots](#-screenshots)
+- [Supported Inputs](#supported-inputs)
+- [What the Reviewer Checks](#what-the-reviewer-checks)
+- [Tech Stack](#tech-stack)
+- [Installation](#quickstart--development--local-run)
+- [Configuration](#configuration--api-keys)
+- [Future Improvements](#future-improvements)
+- [Contributing](#contributing)
+
+  ## 🚀 Project Highlights
+
+- 🤖 AI-powered code review using Google Gemini
+- 📁 Analyze source files, ZIP projects, and GitHub repositories
+- 📊 Interactive dashboard with quality metrics and visualizations
+- 💬 Chat with your uploaded code using AI
+- 📄 Download detailed HTML review reports
+- 🎯 Supports multiple programming languages
+
+- 
 ## Preview
+## 📸 Screenshots
 
-Add screenshots to the `assets/` folder and reference them here to showcase the project. Example:
-
-```
 <p align="center">
-  <img src="assets/dashboard.png" width="900">
+  <img src="assets/home.png" width="48%">
+  <img src="assets/dashboard.png" width="48%">
 </p>
-```
 
-Recommended images to include:
+<p align="center">
+  <img src="assets/analysis.png" width="48%">
+  <img src="assets/recommendations.png" width="48%">
+</p>
 
-- `assets/dashboard.png` — main dashboard with score and radar chart
-- `assets/report.png` — HTML report preview
-- `assets/chat.png` — chat-with-code interface
-
+<p align="center">
+  <img src="assets/chat.png" width="48%">
+  <img src="assets/report.png" width="48%">
+</p>
 ---
 
 ## Features
