@@ -1,3 +1,7 @@
-from reviewer.git_utils import get_diff
+from reviewer.code_reviewer import CodeReviewer
 
-print(get_diff())
+reviewer = CodeReviewer()
+
+report = reviewer.review_git()
+
+print(report)
